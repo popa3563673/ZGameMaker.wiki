@@ -2,6 +2,6 @@
 Создает задержку между выполнением следующей команды.
 
 Пример
-[print(hi)](url)
+[print(hi)](https://github.com/popa3563673/ZGameMaker/wiki/PRINT)
 wait(5)
-[print(hi)](url)
+[print(hi)](https://github.com/popa3563673/ZGameMaker/wiki/PRINT)
