@@ -1,1 +1,1 @@
-Home,PRINT,WAIT,readme,
+Home,PRINT,WAIT,readme,TEST,
